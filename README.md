@@ -10,6 +10,6 @@ Run the greeter:
 python greet.py
 ```
 
-## Requirments
+## Requirements
 
 - Python 3.8+
